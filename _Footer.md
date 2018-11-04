@@ -1,1 +1,1 @@
-> Este repositório faz parte de um desafio para processo seletivo da vaga de Desenvolvedor Frontend. Não trata-se de um produto oficial da empresa Senior. A utilização da logomarca na barra superior serve apenas para fins ilustrativos.
+> Este repositório faz parte do desafio para processo seletivo da vaga de Desenvolvedor Frontend, não se tratando de um produto oficial da empresa Senior. A utilização da logomarca na barra superior serve apenas para fins ilustrativos.
