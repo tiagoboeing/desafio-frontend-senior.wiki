@@ -1,5 +1,3 @@
-> Este repositório faz parte de um desafio para processo seletivo da vaga de Desenvolvedor Frontend. Não trata-se de um produto oficial da empresa Senior. A utilização da logomarca na barra superior serve apenas para fins ilustrativos.
-
 ## Desafio
 
 Construir uma aplicação web para realizar o cadastro de itens.
