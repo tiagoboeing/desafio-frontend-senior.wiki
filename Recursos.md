@@ -1,3 +1,24 @@
 ## Dados fictícios
+Inicialmente caso a aplicação não possua dados, um botão permite que a API seja preenchida com alguns modelos, apenas para agilizar testes.
 
-<div style="position: relative; padding-bottom: 62.5%; height: 0;"><iframe src="https://www.useloom.com/embed/13ef91ce34554d048ecaaffdbd0d94ed" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
+![](http://g.recordit.co/JpGYFw8YV3.gif)
+
+## Padrão de design e responsividade
+
+![](http://g.recordit.co/DEd1lMTqmX.gif)
+
+## `EventEmitter` e `Angular Animations`
+Quando uma rota alterada há emissão de um evento solicitando que o `state` do menu seja alterado. Angular Animations permite que o menu obtenha estados de animação.
+
+![](http://g.recordit.co/juHx8miDcU.gif)
+
+## Snackbar
+![](http://g.recordit.co/TSs5vwbopR.gif)
+
+## `LocalStorage `para personalização
+Alterações na tela de personalização são salvas no `LocalStorage`, sendo assim mesmo em outras abas ou visitas futuras a definição estará segura.
+
+![](http://g.recordit.co/DytkWSFlFk.gif)
+
+## Mask variáveis
+![](http://g.recordit.co/BbzjOVevNS.gif)
