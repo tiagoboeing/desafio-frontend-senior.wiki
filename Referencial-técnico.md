@@ -16,3 +16,8 @@ O arquivo responsável pelas rotas da aplicação é `app.routes.ts` e encontra-
 - **[Concurrently](https://www.npmjs.com/package/concurrently)**: automatizar tarefas localmente, evitando diversos terminais. 
 - **[Ngx-Currency](https://github.com/nbfontana/ngx-currency)**: máscara para campo monetário, padrão brasileiro 
 - **[TextMask](https://github.com/text-mask/text-mask)**: máscaras personalizáveis 
+
+## Concurrently
+Automatiza o processo de subir a aplicação localmente, executando vários comandos em um único terminal. Neste caso Concurrently está subindo JSON-Server e posteriormente o servidor de desenvolvimento do Angular. Com apenas um comando: `npm start`
+
+![](http://g.recordit.co/MllvDp8UcY.gif)
