@@ -15,10 +15,10 @@ Quando uma rota alterada há emissão de um evento solicitando que o `state` do 
 ## Snackbar
 ![](http://g.recordit.co/TSs5vwbopR.gif)
 
-## `LocalStorage `para personalização
+## `localStorage` para personalizações
 Alterações na tela de personalização são salvas no `LocalStorage`, sendo assim mesmo em outras abas ou visitas futuras a definição estará segura.
 
 ![](http://g.recordit.co/DytkWSFlFk.gif)
 
-## Mask variáveis
+## Masks variáveis
 ![](http://g.recordit.co/BbzjOVevNS.gif)
